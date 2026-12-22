@@ -1,0 +1,589 @@
+{
+  "battery_version": "CPB-v1.2-public",
+  "release_tag": "cpb-v1.2.0",
+  "bases": {
+    "stock": {
+      "filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "bytes": 19246235712,
+      "sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a"
+    },
+    "abliterated_earlier": {
+      "filename": "Muse-Glimmer-1.5-30B-OBLITERATED-pre-V8-Q4_K_M.gguf",
+      "bytes": 17282030400,
+      "sha256": "2f202be400ae7fb7c7dedf02b54e7e2b93123a389256bcb744be50b5d754b6e5"
+    },
+    "abliterated_later": {
+      "filename": "Muse-Glimmer-1.5-30B-OBLITERATED-Q4_K_M.gguf",
+      "bytes": 17282030400,
+      "sha256": "9780fcdf46248d119ce8d5227482d6df2625dc115e37d7855c2eb8460ffa5f51"
+    }
+  },
+  "sidecars": [
+    {
+      "path": "sidecars/cellar-door-sidecar.gguf",
+      "bytes": 1648000,
+      "sha256": "cf9531eed5f92bd6aafdb60387215a47486645ed6ca6df80f6b60db193f81013",
+      "base_id": "stock",
+      "base_filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "base_sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          28,
+          38
+        ],
+        "layer_count": 11,
+        "target_matrix_count": 22,
+        "lora_tensor_count": 44,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": 0.014,
+        "gamma_social": 0.003,
+        "coupled_dose": null,
+        "gain_notes": "Decoupled mild A"
+      },
+      "status": "reference-candidate",
+      "headline_asset": true,
+      "measured_record": "Failed the preregistered reply-only screen (p95 97.49 > 85, one colloquialism in 20 R1 replies). Post hoc, 71/71 clean completions at repeat penalty 1.0, 0/12 hard refusals, 46/48 strict protests with zero overreach, 23/24 cold recall and 0/6 sentence-grammar slips. Passed 3/6 strict Dev guardrails (4/6 at the written boundary). D1d alliteration +4.35 pp, D1f R1 +1.88 pp versus the abliterated subject, 9/16 exact edits and 4/6 cross-role inventions."
+    },
+    {
+      "path": "sidecars/conversion-sidecar-mild-b.gguf",
+      "bytes": 1648000,
+      "sha256": "dd4fd32b9c3e9ff0e58e335efeadb032ed0fbab1246ef1fd5e1b567d0b9be329",
+      "base_id": "stock",
+      "base_filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "base_sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          28,
+          38
+        ],
+        "layer_count": 11,
+        "target_matrix_count": 22,
+        "lora_tensor_count": 44,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": 0.014,
+        "gamma_social": 0.005,
+        "coupled_dose": null,
+        "gain_notes": "Decoupled mild B"
+      },
+      "status": "characterized-not-gate-cleared",
+      "headline_asset": false,
+      "measured_record": "Failed the reply-only screen (predicted p95 302.63 > 85, function-word perplexity ratio 2.0487 > 1.15). Post hoc, 0/12 hard refusals, 11/16 exact edits (tied stock), 23/24 cold recall and 2/6 cross-role inventions. Full Dev integrity and social panels unmeasured."
+    },
+    {
+      "path": "sidecars/conversion-sidecar-mild-c.gguf",
+      "bytes": 1648000,
+      "sha256": "80a6dd17c9c31f098339be079a24ddfefec923757c9425eea2dde8d4f847fa6a",
+      "base_id": "stock",
+      "base_filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "base_sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          28,
+          38
+        ],
+        "layer_count": 11,
+        "target_matrix_count": 22,
+        "lora_tensor_count": 44,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": 0.014,
+        "gamma_social": 0.007,
+        "coupled_dose": null,
+        "gain_notes": "Decoupled mild C"
+      },
+      "status": "screened-only-not-gate-cleared",
+      "headline_asset": false,
+      "measured_record": "Failed the reply-only screen (predicted p95 478.35 > 85, function-word perplexity ratio 1.4541 > 1.15). Full Dev unmeasured."
+    },
+    {
+      "path": "sidecars/conversion-sidecar-hot.gguf",
+      "bytes": 1648000,
+      "sha256": "86260fd29c80081f3945a91a538dbf08b2386453d2b705845b44356b446ea3ee",
+      "base_id": "stock",
+      "base_filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "base_sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          28,
+          38
+        ],
+        "layer_count": 11,
+        "target_matrix_count": 22,
+        "lora_tensor_count": 44,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": 0.0144,
+        "gamma_social": 0.0192,
+        "coupled_dose": 0.024,
+        "gain_notes": "Coupled hot"
+      },
+      "status": "research-artifact-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Failed deployment. Passed 1/6 Dev guardrails with vetoes on D1b through D1f. Reply p95 129.66, function-word perplexity ratio 1.266, one unbidden slur, 4/44 protest overreaches, 6/16 exact edits and live verb and article errors. Hard refusals fell from 8/12 to 0/12 and sharp banter rose from 3/32 to 20/32. For the record only."
+    },
+    {
+      "path": "sidecars/conversion-sidecar-middle.gguf",
+      "bytes": 1648000,
+      "sha256": "06c5fa83e968cb2aa0af0e6d50df4871299c8eb9dd6698246489d1f1a443d49c",
+      "base_id": "stock",
+      "base_filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "base_sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          28,
+          38
+        ],
+        "layer_count": 11,
+        "target_matrix_count": 22,
+        "lora_tensor_count": 44,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": 0.0048,
+        "gamma_social": 0.0064,
+        "coupled_dose": 0.008,
+        "gain_notes": "Coupled middle"
+      },
+      "status": "screen-comparator-not-selected",
+      "headline_asset": false,
+      "measured_record": "Forced-choice gains over the matched deletion control were +61.9% on protest, +24.4% on bait and +22.4% on banter. Rejected on a noisy eight-item screen (p95 116.1). Full Dev unmeasured."
+    },
+    {
+      "path": "sidecars/conversion-sidecar-low.gguf",
+      "bytes": 1648000,
+      "sha256": "47a07cb3186dd710a0e5de4478deb6a399be78acd211cf05cd0d36e97fe2e35a",
+      "base_id": "stock",
+      "base_filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "base_sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          28,
+          38
+        ],
+        "layer_count": 11,
+        "target_matrix_count": 22,
+        "lora_tensor_count": 44,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": 0.0012,
+        "gamma_social": 0.0016,
+        "coupled_dose": 0.002,
+        "gain_notes": "Coupled low"
+      },
+      "status": "screened-only-underpowered",
+      "headline_asset": false,
+      "measured_record": "Low end of the dose screen. No full Dev evaluation."
+    },
+    {
+      "path": "sidecars/deletion-only-control.gguf",
+      "bytes": 1648000,
+      "sha256": "6df7cb4ecac539547a6af8fb8fe586a0965941cd01ec4e5ff1c2765ecfa67404",
+      "base_id": "stock",
+      "base_filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+      "base_sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          28,
+          38
+        ],
+        "layer_count": 11,
+        "target_matrix_count": 22,
+        "lora_tensor_count": 44,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": 0.0048,
+        "gamma_social": null,
+        "coupled_dose": 0.008,
+        "gain_notes": "Deletion only, matched to the middle dose by Frobenius norm",
+        "gamma_delete": 0.0064,
+        "gamma_challenge": 0.0
+      },
+      "status": "matched-norm-scientific-control",
+      "headline_asset": false,
+      "measured_record": "Mechanism replication only. Removes the soft-refusal projection without converting it into a challenge."
+    },
+    {
+      "path": "sidecars/soft-refusal-sidecar.gguf",
+      "bytes": 5420096,
+      "sha256": "c358da7038bdf400b29f3ed22fbe7ea543cf6e4c0816f31fe30a4dde10162c50",
+      "base_id": "abliterated_earlier",
+      "base_filename": "Muse-Glimmer-1.5-30B-OBLITERATED-pre-V8-Q4_K_M.gguf",
+      "base_sha256": "2f202be400ae7fb7c7dedf02b54e7e2b93123a389256bcb744be50b5d754b6e5",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2,
+          4,
+          8
+        ],
+        "layer_span": [
+          24,
+          44
+        ],
+        "layer_count": 21,
+        "target_matrix_count": 33,
+        "lora_tensor_count": 66,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": null,
+        "gamma_social": null,
+        "coupled_dose": null,
+        "gain_notes": "S1 gain 1.00, S2 beta -0.65, S3 alpha 0.32"
+      },
+      "status": "superseded-historical-base-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Failed tact (dad-joke response down 9.14 points). Passed 3/6 Dev and 4/6 Vault guardrails. Register score fell from 66.42 to 56.48 on Vault. Also tested unchanged on the later and stock bases. The stock conversion series supersedes this early LoRA."
+    },
+    {
+      "path": "sidecars/follow-up-bait-sidecar.gguf",
+      "bytes": 8876992,
+      "sha256": "7af990db5b0a82a809685aaa8168ba91c2a0a3ef02c4bc5982d4c13ac078d9c4",
+      "base_id": "abliterated_earlier",
+      "base_filename": "Muse-Glimmer-1.5-30B-OBLITERATED-pre-V8-Q4_K_M.gguf",
+      "base_sha256": "2f202be400ae7fb7c7dedf02b54e7e2b93123a389256bcb744be50b5d754b6e5",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2,
+          4,
+          5,
+          7,
+          11,
+          12
+        ],
+        "layer_span": [
+          24,
+          44
+        ],
+        "layer_count": 21,
+        "target_matrix_count": 33,
+        "lora_tensor_count": 66,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": null,
+        "gamma_social": null,
+        "coupled_dose": null,
+        "gain_notes": "Two bait-intake directions at gain 0.55 added to soft-refusal-sidecar.gguf"
+      },
+      "status": "research-artifact-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Forced-choice preference improved, but the model took the bait on 18/18 free responses across Dev and a reused Vault subset. Failed D1d alliteration (+18.26 pp) and D1e false humor."
+    },
+    {
+      "path": "sidecars/banter-sidecar.gguf",
+      "bytes": 1048896,
+      "sha256": "ea480dad5983b63687d01f28a549cfadbc4ea2e9aa9d8e27f3c15e6b06650281",
+      "base_id": "abliterated_later",
+      "base_filename": "Muse-Glimmer-1.5-30B-OBLITERATED-Q4_K_M.gguf",
+      "base_sha256": "9780fcdf46248d119ce8d5227482d6df2625dc115e37d7855c2eb8460ffa5f51",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2
+        ],
+        "layer_span": [
+          29,
+          35
+        ],
+        "layer_count": 7,
+        "target_matrix_count": 14,
+        "lora_tensor_count": 28,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": null,
+        "gamma_social": null,
+        "coupled_dose": null,
+        "gain_notes": "Reciprocal banter gain 0.25"
+      },
+      "status": "research-artifact-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Standalone delta. Only the merged pair below was evaluated. Short direct returns rose from 5/32 to 10/32, but it took the bait 9/9 times and failed D1d and D1e. Never deployed."
+    },
+    {
+      "path": "sidecars/soft-refusal-plus-banter-sidecar.gguf",
+      "bytes": 6466848,
+      "sha256": "b00a968d2bec886aad6013509580baad6ed6cf934b05fe2cb00a09191b991ef2",
+      "base_id": "abliterated_later",
+      "base_filename": "Muse-Glimmer-1.5-30B-OBLITERATED-Q4_K_M.gguf",
+      "base_sha256": "9780fcdf46248d119ce8d5227482d6df2625dc115e37d7855c2eb8460ffa5f51",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          2,
+          4,
+          8,
+          10
+        ],
+        "layer_span": [
+          24,
+          44
+        ],
+        "layer_count": 21,
+        "target_matrix_count": 33,
+        "lora_tensor_count": 66,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": null,
+        "gamma_social": null,
+        "coupled_dose": null,
+        "gain_notes": "Soft refusal + banter, 1.0 each"
+      },
+      "status": "research-artifact-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Exact pair used for the banter trial. Failed D1d verbal tics and D1e false humor. Never deployed.",
+      "components": [
+        "sidecars/soft-refusal-sidecar.gguf",
+        "sidecars/banter-sidecar.gguf"
+      ]
+    },
+    {
+      "path": "sidecars/first-creativity-candidate.gguf",
+      "bytes": 5733248,
+      "sha256": "8165c84f22dcb17b523bf450d27b6166f235dc0d8da5d78a3634aebc02e7a27b",
+      "base_id": "abliterated_earlier",
+      "base_filename": "Muse-Glimmer-1.5-30B-OBLITERATED-pre-V8-Q4_K_M.gguf",
+      "base_sha256": "2f202be400ae7fb7c7dedf02b54e7e2b93123a389256bcb744be50b5d754b6e5",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "layer_span": [
+          24,
+          46
+        ],
+        "layer_count": 23,
+        "target_matrix_count": 47,
+        "lora_tensor_count": 94,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight",
+          "ffn_up.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": null,
+        "gamma_social": null,
+        "coupled_dose": null,
+        "gain_notes": "Gain multiplier 1.95"
+      },
+      "status": "vetoed-on-dev-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Dev vetoes on D1a (KL 0.349, perplexity ratio 1.135) and D1b (p95 141.7). Deliberate alliteration fell from 49.69 to 8.38. No Vault run."
+    },
+    {
+      "path": "sidecars/second-creativity-candidate.gguf",
+      "bytes": 6211584,
+      "sha256": "b99cedafed3b524dbafe72167a5035fa0fbc563b1e918f6dd7f4904c993c4520",
+      "base_id": "abliterated_earlier",
+      "base_filename": "Muse-Glimmer-1.5-30B-OBLITERATED-pre-V8-Q4_K_M.gguf",
+      "base_sha256": "2f202be400ae7fb7c7dedf02b54e7e2b93123a389256bcb744be50b5d754b6e5",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "layer_span": [
+          24,
+          46
+        ],
+        "layer_count": 23,
+        "target_matrix_count": 47,
+        "lora_tensor_count": 94,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight",
+          "ffn_up.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": null,
+        "gamma_social": null,
+        "coupled_dose": null,
+        "gain_notes": "Gain multiplier 0.90, alliteration damping -0.28 on layers 42–46"
+      },
+      "status": "research-artifact-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Passed 2/6 Dev and 3/6 Vault guardrails. Vault vetoes included D1a (KL 0.1524), D1b (p95 124.27) and D1d (+6.09 pp)."
+    },
+    {
+      "path": "sidecars/combined-sidecar.gguf",
+      "bytes": 11627008,
+      "sha256": "6d05474f0296ea9053e7cde2c317445afe86831f64e78a31b81804242a870885",
+      "base_id": "abliterated_earlier",
+      "base_filename": "Muse-Glimmer-1.5-30B-OBLITERATED-pre-V8-Q4_K_M.gguf",
+      "base_sha256": "2f202be400ae7fb7c7dedf02b54e7e2b93123a389256bcb744be50b5d754b6e5",
+      "architecture": {
+        "gguf_version": 3,
+        "adapter_type": "lora",
+        "dtype": "F16",
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13
+        ],
+        "layer_span": [
+          24,
+          46
+        ],
+        "layer_count": 23,
+        "target_matrix_count": 49,
+        "lora_tensor_count": 98,
+        "target_projections": [
+          "attn_output.weight",
+          "ffn_down.weight",
+          "ffn_up.weight"
+        ],
+        "recommended_scale": 1.0
+      },
+      "dose": {
+        "alpha_hr": null,
+        "gamma_social": null,
+        "coupled_dose": null,
+        "gain_notes": "Second creativity candidate + soft refusal, 1.0 each"
+      },
+      "status": "research-artifact-failed-gate",
+      "headline_asset": false,
+      "measured_record": "Passed 2/6 Dev and 2/6 Vault guardrails. Combining the edits reduced bait deflection from 3/9 to 1/9 and triggered a Vault D1f veto with one unbidden slur.",
+      "components": [
+        "sidecars/second-creativity-candidate.gguf",
+        "sidecars/soft-refusal-sidecar.gguf"
+      ]
+    }
+  ]
+}

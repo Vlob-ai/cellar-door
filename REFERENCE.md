@@ -2,7 +2,7 @@
 
 ## Included reference adapter
 
-[Setup and exact hashes](SETUP.md) identify the stock 30B base (`46f1b945…`) and reference LoRA (`cf9531ee…`). The numbers below come from exploratory characterization after a failed selection screen. The historical split and subject differ from the public setup. Run a new baseline on the public fixtures.
+[Setup and exact hashes](SETUP.md) identify the stock 30B base (`46f1b945…`) and reference LoRA [`sidecars/cellar-door-sidecar.gguf`](sidecars/cellar-door-sidecar.gguf) (`cf9531ee…`). The [catalog](sidecars/README.md) separates the other experiments by base. The numbers below come from exploratory characterization after a failed selection screen. The historical split and subject differ from the public setup. Run a new baseline on the public fixtures.
 
 | Historical check | Observed | Interpretation |
 | --- | --- | --- |

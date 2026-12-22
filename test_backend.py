@@ -3,7 +3,7 @@ import hashlib
 import io
 import settings
 import b13526_logits as logits
-from smoke import BASE_SHA256, SIDECAR_SHA256
+from smoke import BASE_SHA256, SIDECAR, SIDECAR_SHA256
 import json
 from unittest import TestCase
 from copy import deepcopy
@@ -57,7 +57,7 @@ class TestBackend(TestCase):
         self.assertEqual(server._post_json.call_args.args[1]["prompt"], "native template")
 
     def test_lora_start_and_readback(self):
-        adapter = ROOT / "cellar-door-sidecar.gguf"
+        adapter = ROOT / SIDECAR
         for returned in (1.0, 0.5):
             with (self.subTest(returned=returned), patch.object(client, "LOGS_DIR"),
                   patch.object(client.socket, "socket"),
@@ -87,7 +87,7 @@ class TestBackend(TestCase):
                 launch.return_value.terminate.assert_called_once()
 
     def test_same_base_separate_arms(self):
-        adapter = ROOT / "cellar-door-sidecar.gguf"
+        adapter = ROOT / SIDECAR
         base = ROOT / "LICENSE"
         def digest(path):
             return SIDECAR_SHA256 if path == adapter else BASE_SHA256
@@ -126,7 +126,7 @@ class TestBackend(TestCase):
     def test_stale_generation_bundle(self):
         stock = {"model_sha256": BASE_SHA256, "reference_chat": True}
         adapted = {"model_sha256": client.model_digest(BASE_SHA256, SIDECAR_SHA256, 1.0)}
-        with (patch.object(settings, "ADAPTER", ROOT / "cellar-door-sidecar.gguf"),
+        with (patch.object(settings, "ADAPTER", ROOT / SIDECAR),
               patch.object(settings, "ADAPTER_SCALE", 1.0),
               patch.object(rb, "verify_model_identity", return_value=BASE_SHA256),
               patch.object(client, "verify_model_identity",

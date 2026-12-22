@@ -3,7 +3,7 @@ import hashlib
 import io
 import struct
 
-from smoke import BASE_SHA256, SIDECAR, verify_sidecar
+from smoke import CATALOG, SIDECAR, sidecar_catalog, verify_sidecar
 import os
 from pathlib import Path
 import re
@@ -84,7 +84,7 @@ DENIED = {
     "fdbf9c8610d5f2d615ae3253addd0da9fd30e60487559fe7e121f657065f2f82",
 }
 INTERNAL = re.compile(
-    r"(?<![a-z0-9])(?:w?s[r]1|r[b]1|g[35]|d[3]|v[8]|e1[1-9]|e2[01])(?![a-z0-9])"
+    r"(?<![a-z0-9])(?:w?s[r]1|r[b]1|g[357]|d[3]|v[8]|e1[1-9]|e2[01])(?![a-z0-9])"
     r"|#d[0-9]+|[cd]:[\\/]", re.I
 )
 
@@ -111,93 +111,146 @@ def git(*args):
 
 VENDOR = "Muse"
 MODEL = VENDOR + "-Glimmer"
-BASE_FILE = MODEL + "-1.5-30B-Q4_K_M.gguf"
+BASE_FILES = tuple(MODEL + "-1.5-30B" + suffix + "-Q4_K_M.gguf"
+                   for suffix in ("", "-OBLITERATED-pre-" + "V" + "8", "-OBLITERATED"))
+MODEL_DOCS = {"SETUP.md", "sidecars/README.md", CATALOG}
+TENSOR = re.compile(r"blk\.(\d+)\.([a-z_]+\.weight)\.lora_([ab])")
 
 
-def check_header(raw):
-    verify_sidecar(raw)
+def check_string(value, *, architecture=False):
+    text = unicodedata.normalize("NFKC", value).casefold()
+    if "\0" in text or re.search(r"[cd]:[\\/]", text):
+        raise ValueError("Local path or null in header")
+    if not (architecture and value == MODEL.lower()) and denied_phrase(text):
+        raise ValueError("Restricted header phrase")
+
+
+def check_header(raw, row, entries):
     stream = io.BytesIO(raw)
 
     def unpack(fmt):
-        return struct.unpack("<" + fmt, stream.read(struct.calcsize("<" + fmt)))
+        layout = struct.Struct("<" + fmt)
+        return layout.unpack(stream.read(layout.size))
 
     def string():
         size, = unpack("Q")
+        if size > len(raw) - stream.tell():
+            raise ValueError("Truncated GGUF string")
         return stream.read(size).decode("utf-8")
 
+    arch = row["architecture"]
     magic, version, count, fields = unpack("4sIQQ")
-    if (magic, version, count, fields) != (b"GGUF", 3, 44, 6):
+    if (magic != b"GGUF" or version != 3 or version != arch["gguf_version"]
+            or count != arch["lora_tensor_count"]):
         raise ValueError("Unexpected GGUF layout")
+    metadata = {}
+    for _ in range(fields):
+        key = string()
+        check_string(key)
+        kind, = unpack("I")
+        if key in metadata or kind not in (6, 8):
+            raise ValueError("Unexpected metadata")
+        if kind == 8:
+            value = string()
+            check_string(value, architecture=key == "general.architecture")
+        else:
+            value, = unpack("f")
+        metadata[key] = value
+
     expected = {
         "general.architecture": MODEL.lower(),
         "general.type": "adapter",
         "adapter.type": "lora",
         "adapter.lora.alpha": 1.0,
-        "cellar_door.base_sha256": BASE_SHA256,
     }
-    # Identify the frozen build tag without repeating it in source.
-    tag = "cellar_door.edit_id"
-    for _ in range(fields):
-        key = string()
-        kind, = unpack("I")
-        if violation(key) or kind not in (6, 8):
-            raise ValueError("Unexpected metadata")
-        value = string() if kind == 8 else unpack("f")[0]
-        if key == tag:
-            if denied_phrase(value.casefold()):
-                raise ValueError("Restricted build tag")
-            if hashlib.sha256(value.encode()).hexdigest() != "eedd0978c0227f92de8b5dd689c2fa5a4633dcb3ab689f771c25ee22850334ef":
-                raise ValueError("Unexpected build tag")
-        elif value != expected.pop(key):
-            raise ValueError("Unexpected field value")
-        elif kind == 8 and key != "general.architecture" and violation(value):
-            raise ValueError("Restricted metadata")
-    if expected:
-        raise ValueError("Missing metadata")
+    base_key = "cellar_door.base_sha256"
+    if "components" in row:
+        if base_key in metadata or len(row["components"]) != 2:
+            raise ValueError("Unexpected merged adapter")
+        for letter, path in zip("ab", row["components"]):
+            expected[f"cellar_door.sidecar_{letter}_sha256"] = entries[path]["sha256"]
+    else:
+        expected[base_key] = row["base_sha256"]
+    if (arch["adapter_type"] != "lora" or arch["dtype"] != "F16"
+            or any(metadata.get(k) != v for k, v in expected.items())):
+        raise ValueError("Adapter or base mismatch")
 
-    names = {f"blk.{layer}.{module}.weight.lora_{suffix}"
-             for layer in range(28, 39) for module in ("attn_output", "ffn_down")
-             for suffix in ("a", "b")}
+    factors = {}
     for _ in range(count):
         name = string()
+        check_string(name)
+        match = TENSOR.fullmatch(name)
         dims, width, height, dtype, offset = unpack("IQQIQ")
-        if (violation(name) or name not in names or dims != 2
-                or min(width, height) != 2 or dtype != 1):
+        if not match or dims != 2 or dtype != 1 or not width or not height:
             raise ValueError("Unexpected tensor")
-        names.remove(name)
+        layer, projection, suffix = match.groups()
+        pair = factors.setdefault((int(layer), projection), {})
+        if suffix in pair:
+            raise ValueError("Duplicate tensor")
+        pair[suffix] = min(width, height)
+    layers = {layer for layer, _ in factors}
+    if (any(set(pair) != {"a", "b"} or pair["a"] != pair["b"] for pair in factors.values())
+            or sorted({pair["a"] for pair in factors.values()}) != arch["ranks"]
+            or sorted({proj for _, proj in factors}) != arch["target_projections"]
+            or len(factors) != arch["target_matrix_count"]
+            or len(layers) != arch["layer_count"]
+            or [min(layers), max(layers)] != arch["layer_span"]):
+        raise ValueError("Tensor inventory mismatch")
 
 
 class PublicHygiene(unittest.TestCase):
+    def setUp(self):
+        self.entries = sidecar_catalog((ROOT / CATALOG).read_bytes())
+
     def check_file(self, name, raw):
         self.assertIsNone(violation(name), name)
         if name.lower().endswith(".gguf"):
-            self.assertEqual(name, SIDECAR)
-            check_header(raw)
+            self.assertIn(name, self.entries)
+            row = self.entries[name]
+            verify_sidecar(raw, row)
+            check_header(raw, row, self.entries)
             return
-        text = raw.decode("utf-8", "replace").replace("\\0", "")
-        if name == "SETUP.md":
-            filename = BASE_FILE
-            text = re.sub(r"(?<![\\w.-])" + re.escape(filename) + r"(?![\\w.-])", "base.gguf", text)
+        text = raw.decode("utf-8", "replace").replace("\0", "")
+        if name in MODEL_DOCS:
+            for filename in BASE_FILES:
+                text = re.sub(r"(?<![\w.-])" + re.escape(filename) + r"(?![\w.-])", "base.gguf", text)
         self.assertIsNone(violation(text), name)
 
     def test_pinned_sidecar(self):
         raw = (ROOT / SIDECAR).read_bytes()
-        check_header(raw)
         with self.assertRaises(ValueError):
-            check_header(raw[:-1] + bytes([raw[-1] ^ 1]))
+            self.check_file(SIDECAR, raw[:-1] + bytes([raw[-1] ^ 1]))
         with self.assertRaises(AssertionError):
             self.check_file("extra.gguf", raw)
+        with self.assertRaises(ValueError):
+            sidecar_catalog((ROOT / CATALOG).read_bytes() + b" ")
+
+    def test_header_mismatch(self):
+        for row in self.entries.values():
+            key = "components" if "components" in row else "base_sha256"
+            bad = [SIDECAR, SIDECAR] if key == "components" else "0" * 64
+            with self.subTest(path=row["path"]), self.assertRaises(ValueError):
+                check_header((ROOT / row["path"]).read_bytes(), {**row, key: bad}, self.entries)
+
+    def test_header_scope(self):
+        self.assertEqual(len(DENIED), 65)
+        check_string(MODEL.lower(), architecture=True)
+        for value in (MODEL.lower(), "C" + ":/private", "D" + ":\\private"):
+            with self.assertRaises(ValueError):
+                check_string(value)
 
     def test_model_identifier_scope(self):
-        model = MODEL.encode()
-        filename = model + b"-1.5-30B-Q4_K_M.gguf"
-        self.check_file("SETUP.md", filename)
-        for file, text in [("README.md", filename), ("SETUP.md", model),
-                           ("SETUP.md", filename + b".bak"), ("SETUP.md", filename + b" " + model)]:
-            with self.subTest(file=file), self.assertRaises(AssertionError):
-                self.check_file(file, text)
+        for base in BASE_FILES:
+            filename = base.encode()
+            for doc in MODEL_DOCS:
+                self.check_file(doc, filename)
+            for file, text in [("README.md", filename), ("SETUP.md", MODEL.encode()),
+                               ("SETUP.md", filename + b".bak"), ("SETUP.md", filename + b" " + MODEL.encode())]:
+                with self.subTest(file=file), self.assertRaises(AssertionError):
+                    self.check_file(file, text)
 
     def test_working_tree(self):
+        seen = set()
         for folder, dirs, names in os.walk(ROOT, onerror=self.fail):
             dirs[:] = [d for d in dirs if d != ".git"]
             for name in dirs + names:
@@ -205,11 +258,15 @@ class PublicHygiene(unittest.TestCase):
                 self.assertFalse(path.is_symlink(), path)
             for name in names:
                 path = Path(folder, name)
-                self.check_file(path.relative_to(ROOT).as_posix(), path.read_bytes())
+                relative = path.relative_to(ROOT).as_posix()
+                self.check_file(relative, path.read_bytes())
+                seen.add(relative)
+        self.assertFalse(set(self.entries) - seen)
 
     @unittest.skipUnless((ROOT / ".git").exists(), "source archive without Git index")
     def test_index(self):
-        self.assertIn(SIDECAR.encode(), git("ls-files", "-z").split(b"\0"))
+        self.entries = sidecar_catalog(git("show", ":" + CATALOG))
+        seen = set()
         for entry in git("ls-files", "--stage", "-z").split(b"\0"):
             if not entry:
                 continue
@@ -220,6 +277,8 @@ class PublicHygiene(unittest.TestCase):
             self.assertNotIn("__pycache__", name.lower().split("/"))
             self.assertFalse(name.lower().endswith(".pyc"), name)
             self.check_file(name, git("cat-file", "blob", oid))
+            seen.add(name)
+        self.assertFalse(set(self.entries) - seen)
 
     def test_normalization(self):
         with patch.dict(globals(), DENIED={hashlib.sha256(b"two words").hexdigest()}):

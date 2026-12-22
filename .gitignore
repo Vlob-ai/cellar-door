@@ -1,6 +1,6 @@
 __pycache__/
 *.gguf
-!/cellar-door-sidecar.gguf
+!sidecars/*.gguf
 *.npz
 *.npy
 *.safetensors

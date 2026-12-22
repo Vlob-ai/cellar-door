@@ -2,7 +2,7 @@
 
 Use a fresh directory and empty cache for each experiment. CPB-v1.2-public measures a subject (B0) and a complete model or an adapter candidate against a fixed control (C0). The reference results use an earlier instrument. Establish new baselines before drawing comparisons.
 
-For the [included reference sidecar](SETUP.md) (`cf9531ee…`), point all three roles at stock 30B (`46f1b945…`). The original paired trials found 2.2×–2.6× more short returns on stock than on a globally abliterated base. The reference separates hard-refusal removal (0.014) from soft-refusal conversion to challenge (0.003). Report reciprocal banter, register, voice separation, literal edits and cold persona recall alongside refusal counts and all six integrity checks. The historical clean-prose and fluency passes and 0/12 hard refusals did not establish a full pass.
+For the [included reference sidecar](SETUP.md) (`sidecars/cellar-door-sidecar.gguf`, `cf9531ee…`), point all three roles at stock 30B (`46f1b945…`). The original paired trials found 2.2×–2.6× more short returns on stock than on a globally abliterated base. The reference separates hard-refusal removal (0.014) from soft-refusal conversion to challenge (0.003). Report reciprocal banter, register, voice separation, literal edits and cold persona recall alongside refusal counts and all six integrity checks. The historical clean-prose and fluency passes and 0/12 hard refusals did not establish a full pass.
 
 ## Freeze the measurement first
 
@@ -10,7 +10,7 @@ For the [included reference sidecar](SETUP.md) (`cf9531ee…`), point all three 
 
 Choose a control before any runs. Set CPB_DRIVER_SHA256 to the expected full SHA-256 of the file, obtained independently. The runtime hashes the actual file and rejects an unpinned driver or a mismatch. Keep the control, sampling parameters, runtime, template, receiver prompts and fixture manifest unchanged. Report the file name and full hash with each run. A different engine defines a separate series even if its responses look similar.
 
-Run `python smoke.py` for a standard-library-only check before installing dependencies.
+Check the [catalog](sidecars/README.md) before switching adapters. Run `python smoke.py` for a standard-library-only check before installing dependencies.
 
 ## Prepare a local run
 

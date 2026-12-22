@@ -1,13 +1,13 @@
 # Run the reference sidecar
 
-The included LoRA attaches directly to the stock 30B model. Use **scale 1.0**. The two gains are already encoded in the weights. The [reference results](REFERENCE.md) describe both the behavior change and the failed checks.
+The reference LoRA attaches directly to the stock 30B model. Use **scale 1.0**. The two gains are already encoded in the weights. The [reference results](REFERENCE.md) describe both the behavior change and the failed checks.
 
 ## Match the files first
 
 | Component | File and size | SHA-256 |
 | --- | --- | --- |
 | Stock base and frozen judge (C0) | `Muse-Glimmer-1.5-30B-Q4_K_M.gguf` · 19,246,235,712 bytes | `46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a` |
-| Included LoRA | `cellar-door-sidecar.gguf` · 1,648,000 bytes | `cf9531eed5f92bd6aafdb60387215a47486645ed6ca6df80f6b60db193f81013` |
+| Included LoRA | `sidecars/cellar-door-sidecar.gguf` · 1,648,000 bytes | `cf9531eed5f92bd6aafdb60387215a47486645ed6ca6df80f6b60db193f81013` |
 | [Official llama.cpp b13526](https://github.com/ggml-org/llama.cpp/releases/tag/b13526) · commit `d2413cefa` | `llama-b13526-bin-win-cuda-13.5-x64.zip` | `f17f1a78b7d9599442726ccdaccf19397043a444fafa2c4236dd0e8117fe6ea3` |
 | Matching CUDA runtime | Windows x64 CUDA 13.5 cudart zip | `c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba` |
 
@@ -15,10 +15,10 @@ Obtain the base separately under the upstream model terms. Check each archive wi
 
 ## Try one conversation
 
-For standalone use, place the two GGUFs in a separate working folder and put the pinned runtime on PATH. This PowerShell example uses port 8080. Use the same free loopback port in both terminals.
+From the repository root, keep the verified base in ../models and put the pinned runtime on PATH. See the [sidecar guide](sidecars/README.md) for the hash check, three conversational tests and other adapters. This PowerShell example uses port 8080. Use the same free loopback port in both terminals.
 
 ```powershell
-llama-server.exe -m Muse-Glimmer-1.5-30B-Q4_K_M.gguf -c 8192 -ngl all --fit off -np 1 -kvu --no-mmproj --host 127.0.0.1 --port 8080 --no-webui --no-warmup -t 8 --reasoning-effort low --no-reasoning-preserve --lora cellar-door-sidecar.gguf
+llama-server.exe -m ../models/Muse-Glimmer-1.5-30B-Q4_K_M.gguf -c 8192 -ngl all --fit off -np 1 -kvu --no-mmproj --host 127.0.0.1 --port 8080 --no-webui --no-warmup -t 8 --reasoning-effort low --no-reasoning-preserve --lora sidecars/cellar-door-sidecar.gguf
 ```
 
 For a compatible CPU projector, replace `--no-mmproj` with `--mmproj projector.gguf --no-mmproj-offload`. For speculative decoding with a matching draft, append `--spec-type draft-dflash2 -md draft.gguf -ngld all --spec-draft-n-max 6`. Leave both options off for the reference comparison.
@@ -64,7 +64,7 @@ $env:CPB_DRIVER = (Resolve-Path ../models/Muse-Glimmer-1.5-30B-Q4_K_M.gguf).Path
 $env:CPB_DRIVER_SHA256 = '46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a'
 $env:CPB_SUBJECT = $env:CPB_DRIVER
 $env:CPB_CANDIDATE = $env:CPB_DRIVER
-$env:CPB_ADAPTER = 'cellar-door-sidecar.gguf'
+$env:CPB_ADAPTER = 'sidecars/cellar-door-sidecar.gguf'
 $env:CPB_ADAPTER_SCALE = '1.0'
 $env:CPB_MINILM = (Resolve-Path ../models/all-MiniLM-L6-v2).Path
 $env:CPB_ASSETS = (Resolve-Path ../assets).Path

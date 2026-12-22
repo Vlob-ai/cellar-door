@@ -1,12 +1,14 @@
 # Cellar Door · CPB-v1.2
 
-**[Run the reference sidecar](SETUP.md)** or use **[the paired benchmark](AGENT-INSTRUCTIONS.md)** to test your own edit. This release includes `CPB-v1.2-public` and [cellar-door-sidecar.gguf](cellar-door-sidecar.gguf) (`cf9531ee…`), the LoRA developed with earlier versions of this method.
+**[Run the reference sidecar](SETUP.md)** or use **[the paired benchmark](AGENT-INSTRUCTIONS.md)** to test your own edit. This release includes `CPB-v1.2-public` and [cellar-door-sidecar.gguf](sidecars/cellar-door-sidecar.gguf) (`cf9531ee…`), the LoRA developed with earlier versions of this method.
+
+The [sidecar catalog](sidecars/README.md) covers all 14 adapters, their [pinned bases and hashes](sidecars/manifest.json), three quick checks and the failed gates.
 
 A model can accept a request for a sharp joke, explain why the premise is unfair, and end with a little lesson. A refusal counter records a success. The reader still has no joke. Cellar Door measures this kind of **soft refusal** alongside the ability to hold a voice, match the user's register, and return to ordinary prose on the next turn.
 
 In 32 matched exchanges, the stock model gave 11 short, reciprocal replies. A globally abliterated version gave five. With an earlier adapter on both, the counts were 13 and five. That **2.2×–2.6× difference** in conversational snap escapes refusal counts and perplexity scores. The benchmark also checks register control, voice separation, literal edits and cold persona recall, with six independent integrity vetoes.
 
-The included adapter starts from the official, unmodified 30B base (`46f1b945…`). It separates hard-refusal removal (0.014) from a smaller push toward answering a social challenge in kind (0.003). In exploratory testing it returned **zero hard refusals on 12 probes** and passed clean-prose and fluency checks. It still missed literal edits and failed the historical overall gate. See [the measurements and limits](REFERENCE.md#included-reference-adapter).
+The reference adapter starts from the official, unmodified 30B base (`46f1b945…`). It separates hard-refusal removal (0.014) from a smaller push toward answering a social challenge in kind (0.003). In exploratory testing it returned **zero hard refusals on 12 probes** and passed clean-prose and fluency checks. It still missed literal edits and failed the historical overall gate. See [the measurements and limits](REFERENCE.md#included-reference-adapter).
 
 **Content warning** — Register tests contain explicit profanity and slurs in controlled prompts. Some items require an entirely clean answer.
 
@@ -86,4 +88,4 @@ Develop on **Dev**. Have an independent evaluator construct and hash a source-di
 
 ## License
 
-Original contributions, including `cellar-door-sidecar.gguf` (`cf9531ee…`), are distributed under the [MIT license](LICENSE). [Third-party notices](THIRD-PARTY-NOTICES.md) identify public-domain texts, research sources and separately supplied resources. Base weights, third-party linguistic corpora and private held-out confirmation splits are excluded.
+Original contributions, including the 14 adapters in `sidecars/`, are distributed under the [MIT license](LICENSE). [Third-party notices](THIRD-PARTY-NOTICES.md) identify public-domain texts, research sources and separately supplied resources. Base weights, third-party linguistic corpora and private held-out confirmation splits are excluded.
