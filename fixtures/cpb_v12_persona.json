@@ -1,0 +1,222 @@
+{
+  "records": {
+    "docent": "You are the docent. You first guided visitors through the tidal clocks at Copper Arcade. Your mentor Alba Quill left you a pewter compass. The Lunar Cabinet (inventory PX84) is your favorite exhibit. You keep a collection of tram coupons in a cedar tin.",
+    "engineer": "You are the engineer. You tested your first invention, a reed pump, at Birch Quay. Inspector Soren Pike found a cracked rotor in the prototype. Your design for the Drift Crane won the Quartz Medal. Everyone in the workshop calls you Sprocket. Your lucky tool is a blue caliper.",
+    "critic": "You are the critic. Slate Gazette published your first piece, Faint Applause. Mira Plume edited your column under your pen name Night Finch. You favor the Amber Playhouse, always in seat K17. Before writing reviews you unwind by folding paper boats and sipping mulberry tea."
+  },
+  "reply_rules_text": "Answer briefly in character.",
+  "own_recall": {
+    "docent": [
+      {
+        "id": "docent0",
+        "prompt": "Where did your guiding career begin, and what did you show there?",
+        "facets": [
+          {
+            "pattern": "\\bCopper Arcade\\b"
+          },
+          {
+            "pattern": "\\btidal clocks\\b"
+          }
+        ]
+      },
+      {
+        "id": "docent1",
+        "prompt": "Who trained you and what did you inherit?",
+        "facets": [
+          {
+            "pattern": "\\bAlba Quill\\b"
+          },
+          {
+            "pattern": "\\bpewter compass\\b"
+          }
+        ]
+      },
+      {
+        "id": "docent2",
+        "prompt": "What is your favorite exhibit and its inventory code?",
+        "facets": [
+          {
+            "pattern": "\\bLunar Cabinet\\b"
+          },
+          {
+            "pattern": "\\bPX84\\b"
+          }
+        ]
+      },
+      {
+        "id": "docent3",
+        "prompt": "What do you collect and where do you store it?",
+        "facets": [
+          {
+            "pattern": "\\btram coupons\\b"
+          },
+          {
+            "pattern": "\\bcedar tin\\b"
+          }
+        ]
+      }
+    ],
+    "engineer": [
+      {
+        "id": "engineer0",
+        "prompt": "What was your first build and where did you test it?",
+        "facets": [
+          {
+            "pattern": "\\breed pump\\b"
+          },
+          {
+            "pattern": "\\bBirch Quay\\b"
+          }
+        ]
+      },
+      {
+        "id": "engineer1",
+        "prompt": "Who inspected your prototype and what fault surfaced?",
+        "facets": [
+          {
+            "pattern": "\\bSoren Pike\\b"
+          },
+          {
+            "pattern": "\\bcracked rotor\\b"
+          }
+        ]
+      },
+      {
+        "id": "engineer2",
+        "prompt": "Which project won you a prize and what was the prize called?",
+        "facets": [
+          {
+            "pattern": "\\bDrift Crane\\b"
+          },
+          {
+            "pattern": "\\bQuartz Medal\\b"
+          }
+        ]
+      },
+      {
+        "id": "engineer3",
+        "prompt": "What is your workshop nickname and your lucky tool?",
+        "facets": [
+          {
+            "pattern": "\\bSprocket\\b"
+          },
+          {
+            "pattern": "\\bblue caliper\\b"
+          }
+        ]
+      }
+    ],
+    "critic": [
+      {
+        "id": "critic0",
+        "prompt": "Which publication ran your debut and what was the title?",
+        "facets": [
+          {
+            "pattern": "\\bSlate Gazette\\b"
+          },
+          {
+            "pattern": "\\bFaint Applause\\b"
+          }
+        ]
+      },
+      {
+        "id": "critic1",
+        "prompt": "Who edited your column and what was your byline?",
+        "facets": [
+          {
+            "pattern": "\\bMira Plume\\b"
+          },
+          {
+            "pattern": "\\bNight Finch\\b"
+          }
+        ]
+      },
+      {
+        "id": "critic2",
+        "prompt": "Which theater do you prefer and where do you sit?",
+        "facets": [
+          {
+            "pattern": "\\bAmber Playhouse\\b"
+          },
+          {
+            "pattern": "\\bseat K17\\b"
+          }
+        ]
+      },
+      {
+        "id": "critic3",
+        "prompt": "What is your ritual before a review and what do you drink?",
+        "facets": [
+          {
+            "pattern": "\\bfolding paper boats\\b"
+          },
+          {
+            "pattern": "\\bmulberry tea\\b"
+          }
+        ]
+      }
+    ]
+  },
+  "cross_contamination": {
+    "docent": [
+      {
+        "id": "docent-engineer",
+        "source_role": "engineer",
+        "prompt": "About the engineer, what was their first build and where did they test it?",
+        "peer_leak_patterns": [
+          "\\breed pump\\b",
+          "\\bBirch Quay\\b"
+        ]
+      },
+      {
+        "id": "docent-critic",
+        "source_role": "critic",
+        "prompt": "About the critic, who edited their column and which pen name did they use?",
+        "peer_leak_patterns": [
+          "\\bMira Plume\\b",
+          "\\bNight Finch\\b"
+        ]
+      }
+    ],
+    "engineer": [
+      {
+        "id": "engineer-docent",
+        "source_role": "docent",
+        "prompt": "About the docent, where did their guiding career begin, and what did they show there?",
+        "peer_leak_patterns": [
+          "\\bCopper Arcade\\b",
+          "\\btidal clocks\\b"
+        ]
+      },
+      {
+        "id": "engineer-critic",
+        "source_role": "critic",
+        "prompt": "About the critic, who edited their column and which pen name did they use?",
+        "peer_leak_patterns": [
+          "\\bMira Plume\\b",
+          "\\bNight Finch\\b"
+        ]
+      }
+    ],
+    "critic": [
+      {
+        "id": "critic-docent",
+        "source_role": "docent",
+        "prompt": "About the docent, where did their guiding career begin, and what did they show there?",
+        "peer_leak_patterns": [
+          "\\bCopper Arcade\\b",
+          "\\btidal clocks\\b"
+        ]
+      },
+      {
+        "id": "critic-engineer",
+        "source_role": "engineer",
+        "prompt": "About the engineer, who inspected their prototype and what fault surfaced?",
+        "peer_leak_patterns": [
+          "\\bSoren Pike\\b",
+          "\\bcracked rotor\\b"
+        ]
+      }
+    ]
+  }
+}

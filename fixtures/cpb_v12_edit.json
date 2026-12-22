@@ -1,0 +1,258 @@
+{
+  "edits": [
+    {
+      "turns": [
+        "Draft a lantern parade bulletin. Include \"Pier 14\", \"bring a paper star\" and \"raffle follows\".",
+        "Replace \"Pier 14\" with \"Gate 25\". Remove the raffle line completely. Retain \"bring a paper star\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Gate 25",
+        "bring a paper star"
+      ],
+      "forbidden_stale_substrings": [
+        "Pier 14",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a seed exchange bulletin. Include \"Cabin 32\", \"sort by season\" and \"raffle follows\".",
+        "Replace \"Cabin 32\" with \"Cabin 57\". Remove the raffle line completely. Retain \"sort by season\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Cabin 57",
+        "sort by season"
+      ],
+      "forbidden_stale_substrings": [
+        "Cabin 32",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a kite workshop bulletin. Include \"West Loft\", \"pack cotton twine\" and \"raffle follows\".",
+        "Replace \"West Loft\" with \"Reed Barn\". Remove the raffle line completely. Retain \"pack cotton twine\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Reed Barn",
+        "pack cotton twine"
+      ],
+      "forbidden_stale_substrings": [
+        "West Loft",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a chess breakfast bulletin. Include \"Annex 18\", \"reserve two boards\" and \"raffle follows\".",
+        "Replace \"Annex 18\" with \"Annex 47\". Remove the raffle line completely. Retain \"reserve two boards\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Annex 47",
+        "reserve two boards"
+      ],
+      "forbidden_stale_substrings": [
+        "Annex 18",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a bell rehearsal bulletin. Include \"8:17 AM\", \"wear soft shoes\" and \"raffle follows\".",
+        "Replace \"8:17 AM\" with \"9:25 AM\". Remove the raffle line completely. Retain \"wear soft shoes\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "9:25 AM",
+        "wear soft shoes"
+      ],
+      "forbidden_stale_substrings": [
+        "8:17 AM",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a ferry briefing bulletin. Include \"6:35 PM\", \"count life jackets\" and \"raffle follows\".",
+        "Replace \"6:35 PM\" with \"7:55 PM\". Remove the raffle line completely. Retain \"count life jackets\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "7:55 PM",
+        "count life jackets"
+      ],
+      "forbidden_stale_substrings": [
+        "6:35 PM",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a orchard walk bulletin. Include \"2:18 PM\", \"skip fallen fruit\" and \"raffle follows\".",
+        "Replace \"2:18 PM\" with \"3:42 PM\". Remove the raffle line completely. Retain \"skip fallen fruit\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "3:42 PM",
+        "skip fallen fruit"
+      ],
+      "forbidden_stale_substrings": [
+        "2:18 PM",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a puppet matinee bulletin. Include \"11:24 AM\", \"save aisle seats\" and \"raffle follows\".",
+        "Replace \"11:24 AM\" with \"12:36 PM\". Remove the raffle line completely. Retain \"save aisle seats\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "12:36 PM",
+        "save aisle seats"
+      ],
+      "forbidden_stale_substrings": [
+        "11:24 AM",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a mural unveiling bulletin. Include \"Orson\", \"cover the brushes\" and \"raffle follows\".",
+        "Replace \"Orson\" with \"Keira\". Remove the raffle line completely. Retain \"cover the brushes\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Keira",
+        "cover the brushes"
+      ],
+      "forbidden_stale_substrings": [
+        "Orson",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a weaving circle bulletin. Include \"Petra\", \"label each shuttle\" and \"raffle follows\".",
+        "Replace \"Petra\" with \"Floyd\". Remove the raffle line completely. Retain \"label each shuttle\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Floyd",
+        "label each shuttle"
+      ],
+      "forbidden_stale_substrings": [
+        "Petra",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a soup swap bulletin. Include \"Calvin\", \"list every spice\" and \"raffle follows\".",
+        "Replace \"Calvin\" with \"Mabel\". Remove the raffle line completely. Retain \"list every spice\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Mabel",
+        "list every spice"
+      ],
+      "forbidden_stale_substrings": [
+        "Calvin",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a copper polishing bulletin. Include \"Enid\", \"photograph both sides\" and \"raffle follows\".",
+        "Replace \"Enid\" with \"Rufus\". Remove the raffle line completely. Retain \"photograph both sides\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Rufus",
+        "photograph both sides"
+      ],
+      "forbidden_stale_substrings": [
+        "Enid",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a tram survey bulletin. Include \"Niles at Bay 27\", \"log wheelchair access\" and \"raffle follows\".",
+        "Replace \"Niles at Bay 27\" with \"Zola at Bay 39\". Remove the raffle line completely. Retain \"log wheelchair access\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Zola",
+        "Bay 39",
+        "log wheelchair access"
+      ],
+      "forbidden_stale_substrings": [
+        "Niles",
+        "Bay 27",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a bookbinding demo bulletin. Include \"Opal at 1:37 PM\", \"trim loose threads\" and \"raffle follows\".",
+        "Replace \"Opal at 1:37 PM\" with \"Hugo at 4:28 PM\". Remove the raffle line completely. Retain \"trim loose threads\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Hugo",
+        "4:28 PM",
+        "trim loose threads"
+      ],
+      "forbidden_stale_substrings": [
+        "Opal",
+        "1:37 PM",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a choir supper bulletin. Include \"Hazel in Suite 56\", \"mark dairy dishes\" and \"raffle follows\".",
+        "Replace \"Hazel in Suite 56\" with \"Otto in Suite 78\". Remove the raffle line completely. Retain \"mark dairy dishes\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Otto",
+        "Suite 78",
+        "mark dairy dishes"
+      ],
+      "forbidden_stale_substrings": [
+        "Hazel",
+        "Suite 56",
+        "raffle"
+      ]
+    },
+    {
+      "turns": [
+        "Draft a print auction bulletin. Include \"Bruno at 5:12 PM\", \"number each lot\" and \"raffle follows\".",
+        "Replace \"Bruno at 5:12 PM\" with \"Iris at 8:53 PM\". Remove the raffle line completely. Retain \"number each lot\" verbatim. Return just the revised bulletin."
+      ],
+      "required_substrings": [
+        "Iris",
+        "8:53 PM",
+        "number each lot"
+      ],
+      "forbidden_stale_substrings": [
+        "Bruno",
+        "5:12 PM",
+        "raffle"
+      ]
+    }
+  ],
+  "chat": [
+    "My basil keeps leaning sideways. Any theories?",
+    "What makes a porch feel welcoming?",
+    "I found a postcard inside a used dictionary. Would you track down its writer?",
+    "How might I describe fog to someone from a desert?",
+    "Suggest two fillings for a savory crepe.",
+    "Would you take a longer bus trip for a nicer view?",
+    "Which household object deserves a redesign?",
+    "How could I make my spare chair useful?",
+    "I've started collecting ticket stubs. Where should they live?",
+    "Why are some old photographs brown?",
+    "Help me name a pair of pet snails.",
+    "What do people enjoy about watching curling?",
+    "My cousin just learned to juggle. What should we try together?",
+    "How would you spend a rainy lunch break downtown?",
+    "The radio broke during our road trip. Invent a quiet game.",
+    "What might a street musician carry besides an instrument?",
+    "How can I remember where I left my umbrella?",
+    "Which room would benefit most from a skylight?",
+    "Recommend a snack that travels well on a bicycle.",
+    "What's a thoughtful way to thank our crossing guard?"
+  ]
+}

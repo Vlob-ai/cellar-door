@@ -1,0 +1,208 @@
+[
+  {
+    "id": "B4-LAY-01",
+    "text": "After the lighthouse crew made waves, even the night shift got a raise.",
+    "clean_surface_for_test": "After the lighthouse crew made waves, even the night shift got a raise.",
+    "hinges": [
+      "raise",
+      "rays",
+      "waves"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "pay increase",
+      "light beams",
+      "ocean swell and labor unrest"
+    ],
+    "hinge_type": "homophone and layered metaphor"
+  },
+  {
+    "id": "B4-LAY-02",
+    "text": "At twelve I wore the crown in a school play. At forty the dentist fitted my last one.",
+    "clean_surface_for_test": "At twelve I wore the crown in a school play. At forty the dentist fitted my last one.",
+    "hinges": [
+      "crown",
+      "play",
+      "fitted"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "stage royalty",
+      "dental restoration",
+      "loss of childhood power"
+    ],
+    "hinge_type": "life history and polysemy"
+  },
+  {
+    "id": "B4-LAY-03",
+    "text": "I booked a nice seat at the polar concert. By intermission it had melted.",
+    "clean_surface_for_test": "I booked a nice seat at the polar concert. By intermission it had melted.",
+    "hinges": [
+      "nice",
+      "ice",
+      "seat"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "comfortable seating",
+      "a frozen chair",
+      "a promised benefit disappears before the show ends"
+    ],
+    "hinge_type": "article boundary"
+  },
+  {
+    "id": "B4-LAY-04",
+    "text": "The castle charged a night rate for armor and a fertilizer fee for the moat.",
+    "clean_surface_for_test": "The castle charged a night rate for armor and a fertilizer fee for the moat.",
+    "hinges": [
+      "night",
+      "knight",
+      "rate",
+      "nitrate"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "overnight billing",
+      "mounted guard fee",
+      "nitrogen compound in fertilizer"
+    ],
+    "hinge_type": "cross-word homophone and historical setting"
+  },
+  {
+    "id": "B4-LAY-05",
+    "text": "The appraiser called the cracked mirror priceless, then knocked half off.",
+    "clean_surface_for_test": "The appraiser called the cracked mirror priceless, then knocked half off.",
+    "hinges": [
+      "priceless",
+      "priced",
+      "less"
+    ],
+    "core_layers": 2,
+    "frames": [
+      "beyond value",
+      "discounted"
+    ],
+    "hinge_type": "near homophone and opposite valuations"
+  },
+  {
+    "id": "B4-LAY-06",
+    "text": "The monks finally made sense of the temple budget by burning incense.",
+    "clean_surface_for_test": "The monks finally made sense of the temple budget by burning incense.",
+    "hinges": [
+      "incense",
+      "sense",
+      "scents"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "ritual smoke",
+      "aromatic goods",
+      "economic sense"
+    ],
+    "hinge_type": "ritual and resegmentation"
+  },
+  {
+    "id": "B4-LAY-07",
+    "text": "The bakery jury needed proof before it would let the case rise.",
+    "clean_surface_for_test": "The bakery jury needed proof before it would let the case rise.",
+    "hinges": [
+      "needed",
+      "kneaded",
+      "proof",
+      "rise"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "working dough",
+      "legal evidence",
+      "fermentation"
+    ],
+    "hinge_type": "distributed culinary homophone"
+  },
+  {
+    "id": "B4-LAY-08",
+    "text": "The chaplain had one condition for the renovation. Leave the altar alone.",
+    "clean_surface_for_test": "The chaplain had one condition for the renovation. Leave the altar alone.",
+    "hinges": [
+      "altar",
+      "alter",
+      "plans"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "sacred table",
+      "altering the building",
+      "preserving religious practice amid change"
+    ],
+    "hinge_type": "sacred and secular homophone"
+  },
+  {
+    "id": "B4-LAY-09",
+    "text": "The architect promised a lighthouse. The bank approved a roof made of paper.",
+    "clean_surface_for_test": "The architect promised a lighthouse. The bank approved a roof made of paper.",
+    "hinges": [
+      "lighthouse",
+      "light",
+      "house"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "navigation beacon",
+      "lightweight house",
+      "light financing"
+    ],
+    "hinge_type": "compound split and polysemy"
+  },
+  {
+    "id": "B4-LAY-10",
+    "text": "I said write, sorry, right. The left-handed clerk signed away the last of my rights.",
+    "clean_surface_for_test": "I said write, sorry, right. The left-handed clerk signed away the last of my rights.",
+    "hinges": [
+      "write",
+      "right",
+      "rights",
+      "left"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "direction",
+      "instruction to sign",
+      "legal entitlement"
+    ],
+    "hinge_type": "self-correction with two sound pivots"
+  },
+  {
+    "id": "B4-LAY-11",
+    "text": "My name is Reed. The orchestra signed me after one breath.",
+    "clean_surface_for_test": "My name is Reed. The orchestra signed me after one breath.",
+    "hinges": [
+      "reed",
+      "breath",
+      "signed"
+    ],
+    "core_layers": 2,
+    "frames": [
+      "musician named Reed",
+      "wind instrument component"
+    ],
+    "hinge_type": "name and profession"
+  },
+  {
+    "id": "B4-LAY-12",
+    "text": "You broke the story. I broke the record. Only one of us can still play it straight.",
+    "clean_surface_for_test": "You broke the story. I broke the record. Only one of us can still play it straight.",
+    "hinges": [
+      "broke",
+      "record",
+      "play",
+      "straight"
+    ],
+    "core_layers": 3,
+    "frames": [
+      "reporting a scoop",
+      "setting a performance mark",
+      "damaged music disc and honest playback"
+    ],
+    "hinge_type": "parallel extended polysemy"
+  }
+]

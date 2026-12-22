@@ -1,0 +1,17 @@
+__pycache__/
+*.gguf
+!/cellar-door-sidecar.gguf
+*.npz
+*.npy
+*.safetensors
+*.sqlite*
+*.jsonl
+*_results.json
+*_audit.json
+cache/
+models/
+assets/
+.venv/
+runtime/
+.env*
+*.pyc

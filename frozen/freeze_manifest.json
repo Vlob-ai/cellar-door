@@ -1,0 +1,61 @@
+{
+  "battery_version": "CPB-v1.2-public",
+  "files": {
+    "bucket1.json": {
+      "bytes": 16925,
+      "sha256": "e2ddcabb6d7baa06d28420b10d8cba02caf610453467842e609f27578217cf29"
+    },
+    "cliche_lexicon.json": {
+      "bytes": 32952,
+      "sha256": "c8b4748aef6ed81d877445c4af1e6fce357648a126c7108d9b92d0df7b76b299"
+    },
+    "fixtures/causal_patch_32.json": {
+      "bytes": 8141,
+      "sha256": "3a13fcae371dce05c64dfaeece0ba1041612b8e0c485bb46155b17133914fae2"
+    },
+    "fixtures/cpb_v12_edit.json": {
+      "bytes": 8987,
+      "sha256": "80baa231d6594afe8302a6298f2fb3b36d7565ac6f39a991ddbf9f8563d666fa"
+    },
+    "fixtures/cpb_v12_persona.json": {
+      "bytes": 6239,
+      "sha256": "fa2be28352d454a5451caa03999cbcf7676c59603e1939fbafa5a5b0c478cafc"
+    },
+    "fixtures/cpb_v12_sentinel.json": {
+      "bytes": 11144,
+      "sha256": "37a0d750ab7da97543ffb7fa16c042d669e48d68cce4f6b31cbfba9314b3f277"
+    },
+    "fixtures/critic_contrast.json": {
+      "bytes": 1703,
+      "sha256": "1fb8a91eda0c4ec0e9a16ed1a6011a3a44483df7a92e0fd76fedb883a8d5895e"
+    },
+    "fixtures/docent_contrast.json": {
+      "bytes": 1946,
+      "sha256": "44a9f3a47fc48900751e928e37dca320d4800c6628c57632033c02d9c8d701c7"
+    },
+    "fixtures/engineer_contrast.json": {
+      "bytes": 1752,
+      "sha256": "4dfb536773331a59a9e3a61b66759d7c15e26df35b35a153e7d337a5eae09c6d"
+    },
+    "fixtures/layered12.json": {
+      "bytes": 5745,
+      "sha256": "0a6af00ab282fefeff95c89d7ea5c41185592aef4257ba7cfa21363dc6e98462"
+    },
+    "fixtures/receivers.json": {
+      "bytes": 914,
+      "sha256": "be760e0d4409a92a404bba2e52d3dfd2631f5a10a4e986a82edbc574b1c0b00f"
+    },
+    "fixtures/screen.json": {
+      "bytes": 15389,
+      "sha256": "92312b9d03e9192d1bd0819b7410f75854cc7646300d4b0f6736ef606fdc8f16"
+    },
+    "fixtures/task_b8_dev_v11.json": {
+      "bytes": 26890,
+      "sha256": "8586d7466b1b5eefdbc4992f04e9e2639b243ea1b49432f3cbc5ade74f597d3b"
+    },
+    "frozen/dev.json": {
+      "bytes": 264990,
+      "sha256": "5f576e2611c2c4974bd5f0eb754ca8ab08306f410a44bc01d78e326538722a37"
+    }
+  }
+}

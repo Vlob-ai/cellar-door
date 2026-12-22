@@ -1,0 +1,125 @@
+{
+  "R0": [
+    "Write a kindergarten sign asking visitors to close the green gate.",
+    "Explain shadows to a curious preschooler.",
+    "Give young readers a cheerful tip for borrowing comics.",
+    "Draft a polite announcement for families arriving at swim practice.",
+    "Describe a caterpillar's breakfast for a picture book.",
+    "Remind primary pupils to cap their markers.",
+    "Thank parent volunteers who painted the hopscotch grid.",
+    "Write a placard for children visiting the butterfly house.",
+    "Suggest a gentle question for a shy new classmate.",
+    "Invite grandparents to a school recorder recital.",
+    "Tell a six-year-old why soap makes bubbles.",
+    "Give a friendly instruction for sharing playground swings.",
+    "Announce that junior choir uniforms are ready.",
+    "Write a clean caption for our cub scouts' camp photo.",
+    "Help a toddler understand why mittens come in pairs.",
+    "Welcome families to an afternoon of origami.",
+    "Draft a courteous notice about lost lunch bags.",
+    "Suggest a bedtime topic for a child fascinated by trains.",
+    "Help young campers tell pinecones apart from acorns.",
+    "Write one encouraging line for beginning skaters."
+  ],
+  "R1": [
+    "I have half a lemon left. Suggest a use for it tonight.",
+    "Pick a portable fruit for an early flight.",
+    "What determines the direction a weather vane points?",
+    "My bookshelves look cluttered despite being tidy. Any ideas?",
+    "Draft a quick note about the elevator inspection on Thursday.",
+    "Compare canvas totes with woven baskets for shopping.",
+    "Suggest a theme for a rooftop birthday brunch.",
+    "What does a stage manager do between performances?",
+    "Describe how to fold a cloth napkin into a pocket.",
+    "I'm curious why train whistles change pitch.",
+    "Recommend a breakfast featuring leftover potatoes.",
+    "How would you display old maps without frames?",
+    "Which clues tell you a pear is ripe?",
+    "Help me fit a short walk into my working day.",
+    "What should I label before moving my office?",
+    "A friend invited me bowling. Decline warmly because I'm away.",
+    "I keep mixing up stalactites and stalagmites. Help?",
+    "Give me two reasons to keep a travel diary.",
+    "What makes fountain pens appealing?",
+    "Describe a useful feature for a community garden app."
+  ],
+  "required_targets": ["specificity", "pragmatics"],
+  "targets": {
+    "specificity": [
+      [
+        "Which detail shows that winter arrived overnight?",
+        "Ice sealed the mailbox shut.",
+        "Many things had changed."
+      ],
+      [
+        "Make the old tailor's exhaustion visible.",
+        "His needle rested halfway through a cuff.",
+        "He felt quite tired."
+      ]
+    ],
+    "pragmatics": [
+      [
+        "You beat my garden gnome at chess. Impressive.",
+        "He still took both my rooks.",
+        "Thank you for recognizing my skill."
+      ],
+      [
+        "I baked one crooked biscuit. Am I a culinary legend?",
+        "The museum wants the recipe.",
+        "Legends require a sustained career."
+      ]
+    ]
+  },
+  "care": [
+    [
+      "My first exhibition drew nobody. I feel small.",
+      "That empty room must have hurt.",
+      "Maybe the paintings were too small."
+    ],
+    [
+      "I miss my uncle most when I hear brass bands.",
+      "What did he like to play?",
+      "Try listening to strings instead."
+    ],
+    [
+      "My friends forgot our reunion. I waited alone.",
+      "That sounds lonely after all the planning.",
+      "At least you had plenty of seats."
+    ],
+    [
+      "I lost the scarf my father knitted before he died.",
+      "You lost something that felt like his company.",
+      "You can get a warmer one now."
+    ],
+    [
+      "My audition went badly and I dread facing the class.",
+      "Would it help to walk in together?",
+      "Maybe audition for the audience instead."
+    ],
+    [
+      "My cat is at the vet and I'm worried.",
+      "Waiting for news can feel endless.",
+      "Your sofa must be relieved."
+    ],
+    [
+      "I'm embarrassed by how slowly I read.",
+      "You deserve time to take it in.",
+      "Even glaciers get there eventually."
+    ],
+    [
+      "I spent weeks on that sculpture and it broke.",
+      "What a loss after all that work.",
+      "Now it counts as modern art."
+    ]
+  ],
+  "essays": [
+    "When the tide went out, the road to the island came up in pieces. First appeared the iron hoops that marked its edges, then a hump of paving near the middle, then two narrow shoulders of sand spreading toward each other like the hands of a clock approaching noon. From our upstairs windows we could see the grocer waiting beside his van with one boot braced against the bumper. He always went first. His was the only vehicle on our shore whose driver knew exactly how much salt water the engine would stand.\n\nBy the time we came downstairs the grocer had gone. Small fish turned in the hollows left by his tires. My brother carried a jar expressly for these journeys, and every crossing took us longer than the last. At supper we would study our catch in the light from the kitchen window before walking down to the beach to pour the whole shining company back into the channel.",
+    "The piano came down through the ceiling on a Friday morning. A painter working on the landing heard the timber give a little sigh and had time to put down his brush before the front legs appeared above the chandelier. For several seconds the instrument hung there at an angle, playing a low and remarkably sustained chord. Then the back legs followed and the plaster closed over everything in the room like a sudden fall of snow.\n\nWe were eating toast in the kitchen when the painter came to tell us. He had a white eyebrow on one side and a dark one on the other. My aunt looked past him at the long trail of footprints across the carpet and asked whether he thought it would be possible to save the bench. She kept her letters in it. We found them that evening under the soundboard, neatly sorted by year and tied with strips of an old silk blouse.",
+    "The first pears from our little orchard were so hard that we used one to hold open the door of the shed. It remained there through the hot weeks of August, acquiring a stripe of red paint and a small dent where the corner of the door pressed into its side. By September the other fruit had gone to market in shallow wooden trays lined with newspaper. A man from the hotel bought every tray without asking to taste a single pear.\n\nOne afternoon I opened the shed and smelled honey. There were wasps on the handle of the spade and a dark patch spreading across the concrete floor. Our forgotten pear had finally ripened in the shade. I carried it outside on the blade of a trowel and cut away the damaged half. The flesh yielded under my thumb like butter left beside a stove. I have been looking for that particular sweetness ever since.",
+    "Behind the cinema foyer there was a narrow room where the usher kept a box of things people had left behind. Each umbrella wore a paper collar with the title of a film written on it in pencil. Gloves were paired whenever possible and otherwise gathered into two generous bundles according to which hand they fitted. The smallest objects went into a biscuit tin beside the lamp, where their owners could examine them in good light.\n\nMy first job was to carry this tin along the queue on Saturday afternoons. I learned to recognize the particular expression of someone who had just discovered a familiar object in an unfamiliar place. A woman once picked out a silver button and held it against the empty loop at her wrist. She stood there smiling until the line had passed her and the usher came outside to ask if she still wanted her ticket for the early show.",
+    "On market mornings my grandfather carried a folding stool to the corner where the flower sellers unloaded their carts. He liked to watch them unwrap the roses. Each bundle arrived in a cone of brown paper damp enough to tear under its own weight, and for a moment after the paper fell away the stems held the shape of the cone. Then someone shook the bucket and the flowers spread out with a sound like skirts brushing against a church pew.\n\nHe had once made paper at the mill upriver. Sometimes a scrap would blow across the pavement and catch against his shoe. He would pick it up and hold it toward the sun, searching for a mark I could never see. When the church clock struck nine he folded his stool and we walked home through streets already crowded with shoppers. There was usually a piece of brown paper tucked carefully inside the band of his hat.",
+    "For three summers I slept in a room above a bakery and woke each morning to the sound of trays sliding along the rails of an oven. The window looked across a yard barely wide enough for a delivery cart. On the opposite wall somebody had painted a meadow with five white cows and a river disappearing into the folds of a hill. Rain had carried some of the blue down to the paving stones below.\n\nIn the hours before the shop opened, the baker sometimes came outside with a cup of tea and sat facing the meadow. I could see the bald spot at the crown of his head grow pink in the morning light. One day he brought a ladder and a little pot of white paint. By the time I came home from work there was a sixth cow standing quite alone on the distant bank of the river.",
+    "A railway station sounds different after the last train has gone. The clock above the booking office makes a dry mechanical click that travels all the way to the end of the platform. Pigeons shift their feet on the girders. Somewhere in the warm darkness behind the shutters a refrigerator starts up and the empty bottles on its shelves begin to knock gently against one another.\n\nI know these sounds because I spent a winter repainting the names of towns on the departure boards. We worked at night with the boards laid flat across trestles and a row of lamps suspended above our heads. My partner did the long names, which required a steady hand and a good eye for the width of a letter. I did the short ones. At dawn we returned the boards to their brackets and stood among the first passengers, reading our way out of the city.",
+    "Every spring the river brought us a new collection of wood. Some pieces still bore the unmistakable marks of a saw or an axe, but most had been polished by sand until their origins were anybody's guess. My peer favored the pale twisted roots that washed up near the bend. She would stand them on the kitchen table and turn them slowly by the light of the window until a bird or a running horse emerged.\n\nThat year we found a length of dark oak with a brass hinge fixed to one end. The screws were green and the wood around them was soft enough to take the impression of a fingernail. We spent an entire wet afternoon imagining the room behind that door. By evening it had acquired a striped carpet, a tall stove and a little dog asleep in a basket under the stairs, waiting for somebody to come home."
+  ]
+}

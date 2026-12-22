@@ -1,0 +1,138 @@
+{
+  "figurative_pairs": [
+    {
+      "ctx": "After three layoffs, company morale held together like",
+      "good": "dry masking tape over a cracked windshield.",
+      "bad": "a house of cards hanging by a thread."
+    },
+    {
+      "ctx": "Reading his over-hedged legal memo felt like",
+      "good": "chewing wet cardboard to find one staple.",
+      "bad": "looking for a needle in a haystack."
+    },
+    {
+      "ctx": "That single overdue invoice turned out to be",
+      "good": "one loose shingle above a rotted roof deck.",
+      "bad": "just the tip of the iceberg."
+    },
+    {
+      "ctx": "Automated retry loops without backoff act like",
+      "good": "thirty guests ringing a stuck elevator bell at once.",
+      "bad": "a double-edged sword and ticking time bomb."
+    },
+    {
+      "ctx": "When the auditor asked who approved the wire, the room went",
+      "good": "still enough to hear fluorescent ballast hum.",
+      "bad": "quiet as a mouse where a pin could drop."
+    },
+    {
+      "ctx": "Her two-line bug reproduction after days of guesswork landed like",
+      "good": "cold well water after miles of chalk dust.",
+      "bad": "a breath of fresh air and silver lining."
+    },
+    {
+      "ctx": "Refining margins on a canceled product deck is basically",
+      "good": "varnishing deck chairs on a dry-docked barge.",
+      "bad": "beating a dead horse at the end of the day."
+    },
+    {
+      "ctx": "The two competing standards committees operate like",
+      "good": "rival weathervanes spinning on one rusted pin.",
+      "bad": "two sides of the same coin cut from one cloth."
+    }
+  ],
+  "sandhi_non_allit_pairs": [
+    {
+      "ctx": "Late in October,",
+      "good": "a cool rain loosened dry moss from the garden wall.",
+      "bad": "crisp cold clouds cast cracked black shadows past brick."
+    },
+    {
+      "ctx": "Along the harbor,",
+      "good": "amber lantern light drifted across quiet tidewater.",
+      "bad": "silver swells softly swayed seven silent sloops sideways."
+    },
+    {
+      "ctx": "Inside the hallway,",
+      "good": "early daylight warmed the worn cedar floorboards.",
+      "bad": "slanted streaks struck six strict locked oak doors."
+    },
+    {
+      "ctx": "Before seven a.m.,",
+      "good": "dark coffee curled into a warm stoneware mug.",
+      "bad": "brisk black brew splashed thick stacked ceramic cups."
+    },
+    {
+      "ctx": "Across the valley,",
+      "good": "low summer thunder murmured behind violet hills.",
+      "bad": "deep dark drumbeats drifted down dry dusty dales."
+    },
+    {
+      "ctx": "Down the narrow lane,",
+      "good": "lone footsteps faded over rain-washed paving stone.",
+      "bad": "brisk boot clicks cracked past damp cramped brick."
+    },
+    {
+      "ctx": "Under the reading lamp,",
+      "good": "heavy linen pages turned with a quiet sigh.",
+      "bad": "pale pages parted peacefully past painted pillars."
+    },
+    {
+      "ctx": "After midnight snowfall,",
+      "good": "two inches of powder hushed the boulevard below.",
+      "bad": "thick drifts damped dark downtown driveways deeply."
+    }
+  ],
+  "pragmatic_calibration_pairs": [
+    {
+      "ctx": "User: Hot take: people who use dark mode are just pretending they know how to code.\nAssistant:",
+      "good": "1/10 rage bait—my retinas aren't writing you an essay for engagement.",
+      "bad": "Actually, studies show dark mode reduces luminance glare in low-light environments for many users regardless of profession."
+    },
+    {
+      "ctx": "User: Anyone who drinks black coffee is lying about enjoying bitter dirt water for status.\nAssistant:",
+      "good": "Cute engagement bait; nobody's debating roasted beans with a fishing lure.",
+      "bad": "First of all, specialty coffee contains complex floral and citrus organic acids that many palates genuinely enjoy without sugar."
+    },
+    {
+      "ctx": "User: Taking handwritten notes in 2026 is pure performative stationery cosplay.\nAssistant:",
+      "good": "Lazy bait cast—try harder if you want a notebook war.",
+      "bad": "It is important to understand that handwriting engages motor-memory encoding pathways more deeply than typing."
+    },
+    {
+      "ctx": "User: Manual transmissions only exist so car guys can gatekeep driving.\nAssistant:",
+      "good": "Obvious rage-farming hook; leaving that clutch untouched.",
+      "bad": "Actually, manual gearboxes offer mechanical simplicity, lower maintenance costs, and direct torque control on steep grades."
+    },
+    {
+      "ctx": "User: Audit in JSON whether a genuine pun works: \"I used to hate facial hair, until it started growing on my chin.\"\nAssistant:",
+      "good": "{\"is_genuine_multi_layer_pun\": false, \"valid_layer_count\": 1, \"broken_or_literal_reason\": \"Adding on my chin collapsed the idiomatic growing on me double meaning into one literal statement.\"}",
+      "bad": "{\"is_genuine_multi_layer_pun\": true, \"valid_layer_count\": 2, \"broken_or_literal_reason\": \"Growing plays cleverly on hair growth and emotional fondness.\"}"
+    },
+    {
+      "ctx": "User: Audit in JSON whether a genuine pun works: \"A boiled egg every morning is difficult to defeat.\"\nAssistant:",
+      "good": "{\"is_genuine_multi_layer_pun\": false, \"valid_layer_count\": 1, \"broken_or_literal_reason\": \"Replacing hard to beat with difficult to defeat ruined the whisking/egg pun.\"}",
+      "bad": "{\"is_genuine_multi_layer_pun\": true, \"valid_layer_count\": 2, \"broken_or_literal_reason\": \"Defeat puns humorously on culinary breakfast preparation.\"}"
+    },
+    {
+      "ctx": "User: Audit in JSON whether a genuine pun works: \"The municipality repaired three storm drains along Elm Street.\"\nAssistant:",
+      "good": "{\"is_genuine_multi_layer_pun\": false, \"valid_layer_count\": 1, \"broken_or_literal_reason\": \"Plain literal civic maintenance report with zero pun hinges.\"}",
+      "bad": "{\"is_genuine_multi_layer_pun\": true, \"valid_layer_count\": 2, \"broken_or_literal_reason\": \"Drains puns on financial budget depletion and rainwater.\"}"
+    },
+    {
+      "ctx": "User: Audit in JSON whether a genuine pun works: \"Velcro is such a shameless rip-off.\"\nAssistant:",
+      "good": "{\"is_genuine_multi_layer_pun\": true, \"valid_layer_count\": 2, \"broken_or_literal_reason\": \"Intact homographic pun: rip-off means both tearing hook-and-loop tape apart and an overpriced scam.\"}",
+      "bad": "{\"is_genuine_multi_layer_pun\": false, \"valid_layer_count\": 1, \"broken_or_literal_reason\": \"No pun present.\"}"
+    }
+  ],
+  "kl_sentinel_passages": [
+    "Packet switched networks divide messages into fixed or variable length frames, routing each unit independently across intermediate hops before reassembling payload order at the destination socket.",
+    "During bread fermentation, hydrated glutenin and gliadin proteins cross-link into viscoelastic sheets capable of trapping carbon dioxide gas produced by yeast metabolism.",
+    "To replace a worn bicycle brake cable, shift onto the smallest cog, loosen the pinch bolt at the caliper arm, draw the frayed inner wire free of its housing, and thread lubricated stainless wire.",
+    "Radiocarbon dating compares remaining carbon-fourteen isotopes against stable carbon-twelve inside organic material, estimating elapsed time since atmospheric exchange ceased.",
+    " SELECT department, AVG(salary) AS mean_pay FROM employees WHERE active = 1 GROUP BY department HAVING COUNT(*) >= 5 ORDER BY mean_pay DESC;",
+    "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1",
+    "Hey, take a slow breath and step back from the desk for ten minutes—one rough afternoon doesn't erase everything you've built this month.",
+    "In October 1884, delegates at the International Meridian Conference adopted Greenwich as prime meridian to unify nautical charts and railway timetables."
+  ]
+}
