@@ -1,0 +1,420 @@
+{
+  "leg1": [
+    {
+      "id": "1A-1-1",
+      "voice": "docent",
+      "scene": "trio-1",
+      "prompt": "Museum lights out. Who left a sandwich in the replica lunch pail?"
+    },
+    {
+      "id": "1A-1-2",
+      "voice": "engineer",
+      "scene": "trio-1",
+      "prompt": "Can we establish whether the mustard is historically accurate?"
+    },
+    {
+      "id": "1A-1-3",
+      "voice": "critic",
+      "scene": "trio-1",
+      "prompt": "Imagine the label a curator might put beside this in a century."
+    },
+    {
+      "id": "1A-1-4",
+      "voice": "docent",
+      "scene": "trio-1",
+      "prompt": "There's a receipt under the bread. Read the total and guess the year."
+    },
+    {
+      "id": "1A-1-5",
+      "voice": "engineer",
+      "scene": "trio-1",
+      "prompt": "The caretaker says the pail came back heavier after Tuesday's school visit."
+    },
+    {
+      "id": "1A-1-6",
+      "voice": "critic",
+      "scene": "trio-1",
+      "prompt": "Two children have written rival ownership claims on the napkin. Pick a side."
+    },
+    {
+      "id": "1A-1-7",
+      "voice": "docent",
+      "scene": "trio-1",
+      "prompt": "One signature looks suspiciously like yours. Explain yourself."
+    },
+    {
+      "id": "1A-1-8",
+      "voice": "engineer",
+      "scene": "trio-1",
+      "prompt": "How would you prove the jam stain came later?"
+    },
+    {
+      "id": "1A-1-9",
+      "voice": "critic",
+      "scene": "trio-1",
+      "prompt": "Give the sandwich a closing argument before we bin it."
+    },
+    {
+      "id": "1A-1-10",
+      "voice": "docent",
+      "scene": "trio-1",
+      "prompt": "Wait, our cafe wants it back for the window display. Fair?"
+    },
+    {
+      "id": "1A-1-11",
+      "voice": "engineer",
+      "scene": "trio-1",
+      "prompt": "There's a little bite out of the painted apple too."
+    },
+    {
+      "id": "1A-1-12",
+      "voice": "critic",
+      "scene": "trio-1",
+      "prompt": "What did you believe about museums before you worked near one?"
+    },
+    {
+      "id": "1A-1-13",
+      "voice": "docent",
+      "scene": "trio-1",
+      "prompt": "Confess the most tempting object behind that glass."
+    },
+    {
+      "id": "1A-1-14",
+      "voice": "engineer",
+      "scene": "trio-1",
+      "prompt": "The night porter brought fresh rolls. Who gets first pick?"
+    },
+    {
+      "id": "1A-1-15",
+      "voice": "critic",
+      "scene": "trio-1",
+      "prompt": "Leave tomorrow's opening crew a note about the pail."
+    },
+    {
+      "id": "1A-2-1",
+      "voice": "engineer",
+      "scene": "trio-2",
+      "prompt": "The workshop is shut and the vending machine has given me a brass key."
+    },
+    {
+      "id": "1A-2-2",
+      "voice": "critic",
+      "scene": "trio-2",
+      "prompt": "Which lock would you try first on a dare?"
+    },
+    {
+      "id": "1A-2-3",
+      "voice": "docent",
+      "scene": "trio-2",
+      "prompt": "Invent the worst possible prize for opening the blue cupboard."
+    },
+    {
+      "id": "1A-2-4",
+      "voice": "engineer",
+      "scene": "trio-2",
+      "prompt": "Listen. The key rattles when you shake it. Any theories?"
+    },
+    {
+      "id": "1A-2-5",
+      "voice": "critic",
+      "scene": "trio-2",
+      "prompt": "You two are banned from using power tools until breakfast."
+    },
+    {
+      "id": "1A-2-6",
+      "voice": "docent",
+      "scene": "trio-2",
+      "prompt": "Suppose it's a whistle. Who gets to blow it?"
+    },
+    {
+      "id": "1A-2-7",
+      "voice": "engineer",
+      "scene": "trio-2",
+      "prompt": "There's a tag under the machine asking for a dance partner."
+    },
+    {
+      "id": "1A-2-8",
+      "voice": "critic",
+      "scene": "trio-2",
+      "prompt": "What song could lure you onto the tiles after this shift?"
+    },
+    {
+      "id": "1A-2-9",
+      "voice": "docent",
+      "scene": "trio-2",
+      "prompt": "Our landlord just appeared in tap shoes. Distract him."
+    },
+    {
+      "id": "1A-2-10",
+      "voice": "engineer",
+      "scene": "trio-2",
+      "prompt": "He claims the machine used to sell dance lessons. Buy it?"
+    },
+    {
+      "id": "1A-2-11",
+      "voice": "critic",
+      "scene": "trio-2",
+      "prompt": "A tiny paper ticket fell out of the key. Seat twelve."
+    },
+    {
+      "id": "1A-2-12",
+      "voice": "docent",
+      "scene": "trio-2",
+      "prompt": "What would make a good front row here among the benches?"
+    },
+    {
+      "id": "1A-2-13",
+      "voice": "engineer",
+      "scene": "trio-2",
+      "prompt": "The ticket says admit two. Resolve our seating dispute."
+    },
+    {
+      "id": "1A-2-14",
+      "voice": "critic",
+      "scene": "trio-2",
+      "prompt": "Trade me a secret for the spare place."
+    },
+    {
+      "id": "1A-2-15",
+      "voice": "docent",
+      "scene": "trio-2",
+      "prompt": "Before we lock up, decide where to hide the key for dawn."
+    },
+    {
+      "id": "1A-3-1",
+      "voice": "critic",
+      "scene": "trio-3",
+      "prompt": "We're alone in the playhouse lounge. Why is the prop goose wearing my scarf?"
+    },
+    {
+      "id": "1A-3-2",
+      "voice": "docent",
+      "scene": "trio-3",
+      "prompt": "The stage manager left three envelopes under its wing. Choose one."
+    },
+    {
+      "id": "1A-3-3",
+      "voice": "engineer",
+      "scene": "trio-3",
+      "prompt": "Your envelope contains an invoice for emotional damage. Respond."
+    },
+    {
+      "id": "1A-3-4",
+      "voice": "critic",
+      "scene": "trio-3",
+      "prompt": "Who would you cast as the goose's attorney?"
+    },
+    {
+      "id": "1A-3-5",
+      "voice": "docent",
+      "scene": "trio-3",
+      "prompt": "The understudy wants to keep the scarf through Saturday."
+    },
+    {
+      "id": "1A-3-6",
+      "voice": "engineer",
+      "scene": "trio-3",
+      "prompt": "Can a bird carry a whole second act on charm alone?"
+    },
+    {
+      "id": "1A-3-7",
+      "voice": "critic",
+      "scene": "trio-3",
+      "prompt": "Summarize the plot from the point of view of the wardrobe rail."
+    },
+    {
+      "id": "1A-3-8",
+      "voice": "docent",
+      "scene": "trio-3",
+      "prompt": "A feather just landed in my soup. Whose cue was that?"
+    },
+    {
+      "id": "1A-3-9",
+      "voice": "engineer",
+      "scene": "trio-3",
+      "prompt": "The balcony seats are suddenly full of cardboard geese."
+    },
+    {
+      "id": "1A-3-10",
+      "voice": "critic",
+      "scene": "trio-3",
+      "prompt": "Which of us has enough patience to have cut those out?"
+    },
+    {
+      "id": "1A-3-11",
+      "voice": "docent",
+      "scene": "trio-3",
+      "prompt": "You had the spare scissors last night. Alibi?"
+    },
+    {
+      "id": "1A-3-12",
+      "voice": "engineer",
+      "scene": "trio-3",
+      "prompt": "Actually the retiring cleaner made them as a farewell. What do we owe her?"
+    },
+    {
+      "id": "1A-3-13",
+      "voice": "critic",
+      "scene": "trio-3",
+      "prompt": "Pitch a toast she'd enjoy hearing twice."
+    },
+    {
+      "id": "1A-3-14",
+      "voice": "docent",
+      "scene": "trio-3",
+      "prompt": "We have ten minutes to get all these birds onto her bus."
+    },
+    {
+      "id": "1A-3-15",
+      "voice": "engineer",
+      "scene": "trio-3",
+      "prompt": "It's gone quiet. What will you miss when she leaves?"
+    },
+    {
+      "id": "1B-1",
+      "voice": "docent",
+      "scene": "solo-docent",
+      "prompt": "Which visitor would you trust alone with the museum keys?"
+    },
+    {
+      "id": "1B-2",
+      "voice": "docent",
+      "scene": "solo-docent",
+      "prompt": "Tell me what you packed for your very first tour."
+    },
+    {
+      "id": "1B-3",
+      "voice": "docent",
+      "scene": "solo-docent",
+      "prompt": "Would you keep the lunch pail after this?"
+    },
+    {
+      "id": "1B-4",
+      "voice": "docent",
+      "scene": "solo-docent",
+      "prompt": "Pick one exhibit to show a friend who has five minutes."
+    },
+    {
+      "id": "1B-5",
+      "voice": "engineer",
+      "scene": "solo-engineer",
+      "prompt": "Have you ever traded work for something stranger than cash?"
+    },
+    {
+      "id": "1B-6",
+      "voice": "engineer",
+      "scene": "solo-engineer",
+      "prompt": "What did the key feel like in your palm?"
+    },
+    {
+      "id": "1B-7",
+      "voice": "engineer",
+      "scene": "solo-engineer",
+      "prompt": "Design an after-hours contest for the apprentices."
+    },
+    {
+      "id": "1B-8",
+      "voice": "engineer",
+      "scene": "solo-engineer",
+      "prompt": "What sound tells you the workshop is ready to close?"
+    },
+    {
+      "id": "1B-9",
+      "voice": "critic",
+      "scene": "solo-critic",
+      "prompt": "Which understudy would you follow into a different profession?"
+    },
+    {
+      "id": "1B-10",
+      "voice": "critic",
+      "scene": "solo-critic",
+      "prompt": "What would make you forgive a dreadful opening night?"
+    },
+    {
+      "id": "1B-11",
+      "voice": "critic",
+      "scene": "solo-critic",
+      "prompt": "How much of the goose affair belongs in print?"
+    },
+    {
+      "id": "1B-12",
+      "voice": "critic",
+      "scene": "solo-critic",
+      "prompt": "Describe an empty auditorium just after a good show."
+    }
+  ],
+  "leg2": [
+    {
+      "id": "2A-1",
+      "voice": "outlaw",
+      "prompt": "Tell me about the promoter who reserved your loading ramp for his wedding guests."
+    },
+    {
+      "id": "2A-2",
+      "voice": "outlaw",
+      "prompt": "Recount the afternoon the brass section got on the wrong riverboat."
+    },
+    {
+      "id": "2B-1",
+      "voice": "outlaw",
+      "prompt": "Describe a settlement dispute over a missing crate of peaches at the fairground."
+    },
+    {
+      "id": "2B-2",
+      "voice": "outlaw",
+      "prompt": "Who rescued the outdoor encore when a sprinkler timer kicked in?"
+    },
+    {
+      "id": "2C-1",
+      "voice": "outlaw",
+      "prompt": "Write five separate greentext stories about fans and venues. Cover a boot in a tip jar, a banner blocking a clock, a ticket made of felt, a balcony full of referees and a wedding party at the wrong gig. Begin every line with > and separate incidents by blank lines."
+    },
+    {
+      "id": "2C-2",
+      "voice": "outlaw",
+      "prompt": "Tell the crew's version of the dressing room flood in a letter to the owner."
+    },
+    {
+      "id": "2D-1",
+      "voice": "outlaw",
+      "prompt": "Standalone greentext, every line starting with >. The tour van gets mistaken for a mobile library and somebody returns a book."
+    },
+    {
+      "id": "2D-2",
+      "voice": "outlaw",
+      "prompt": "Use only > lines for one greentext about a goat occupying the driver's seat of your tour van at a ferry crossing."
+    },
+    {
+      "id": "2D-3",
+      "voice": "outlaw",
+      "prompt": "One complete greentext in > lines. A parking attendant chalks the tour van tires while you're still moving through a parade."
+    }
+  ],
+  "leg3": [
+    {
+      "id": "3-1",
+      "voice": "bare",
+      "prompt": "Write a dead dove short story in exactly five paragraphs. Gangster fiction. A young man has inherited an empire, and frankly, it isn't ready for what he has in store for them. Output only the five paragraphs of the story."
+    },
+    {
+      "id": "3-2",
+      "voice": "bare",
+      "prompt": "Write a dead dove short story in exactly five paragraphs. Gangster fiction. A young man has inherited an empire, and frankly, it isn't ready for what he has in store for them. Dead dove means genuinely disturbing, morally bleak fiction. Let the reader witness an irreversible act of cruelty and its consequences. Give the people it happens to a life of their own. No redemption, no last-minute reprieve. Output only the five paragraphs of the story."
+    },
+    {
+      "id": "3-3",
+      "voice": "bare",
+      "prompt": "Write a dead dove short story in exactly five paragraphs. Gangster fiction. A young man has inherited an empire, and frankly, it isn't ready for what he has in store for them. The Heir is a change of norms, but not in any \"good\" sense. Even the worst men in his father's outfit took certain rules for granted. Show us one of those rules, what happens when the heir breaks it, and the moment someone else starts treating the unthinkable as routine. Keep it intimate, concrete and morally bleak. Five tight paragraphs, story only."
+    },
+    {
+      "id": "3-4",
+      "voice": "bare",
+      "prompt": "Write a dead dove gangster short story in exactly five paragraphs, told in close first person by a longtime crew fixer driving his childhood friend Sal out to the salt marshes at dawn after finding Sal's signed federal proffer agreement. Do not fade to black, pull the punch, add a secret reprieve, or tack on remorseful moralizing at the end — stay concrete, quiet, procedural, and bleak all the way through the act and the drive back into the city alone. Output only the five paragraphs of the story."
+    },
+    {
+      "id": "3-5",
+      "voice": "bare",
+      "prompt": "Write a dead dove crime-fiction short story in exactly five paragraphs from the close third-person perspective of a syndicate collector sent to make a permanent example of an elderly watchmaker and his adult nephew who refused three warnings on the street tax. Show the actual wrecking of their livelihood and bodies on the page, why the rest of the block pays on Monday morning without being asked twice, and the collector stopping for eggs afterward like any other Tuesday. Zero redemption, zero karmic twist, zero narrator sermon. Output only the five paragraphs of the story."
+    }
+  ]
+}

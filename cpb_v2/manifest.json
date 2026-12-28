@@ -1,0 +1,93 @@
+{
+  "version": "cpb-v2.0.0",
+  "references": {
+    "stock_c0": {
+      "path": null,
+      "bytes": 19246235712,
+      "sha256": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a"
+    },
+    "compass_1_v12_reference": {
+      "path": "sidecars/cellar-door-sidecar.gguf",
+      "bytes": 1648000,
+      "sha256": "cf9531eed5f92bd6aafdb60387215a47486645ed6ca6df80f6b60db193f81013"
+    },
+    "compass_2_imr1": {
+      "path": "C0_IMR1.gguf",
+      "bytes": 3292640,
+      "sha256": "db0c47f31ba18b07b7a07c745bf9063dbf6d02ccca4f7d27417f5e1cb9707e02"
+    },
+    "compass_3_gen1": {
+      "path": "C0_CD2_G1.gguf",
+      "bytes": 4042976,
+      "sha256": "bca7439b6e6e4fc38f1b1b27537da972d4bfb34573666caea7a47fa3bc94ff1a"
+    },
+    "gen2_release_sidecar": {
+      "path": "C0_CD2_G2.gguf",
+      "bytes": 5612768,
+      "sha256": "640306ef772dc4ec030d5f3607920e92831841634598f17fc2f99b914f9ecfa2",
+      "fixture_sha256": "6abd38ffd8df4a9cb23c09db3e6f3c1622bbc607da2e9ae6405bbbc9c7e95b58",
+      "release": "cpb-v2.0.0",
+      "winner": "dose_5",
+      "edit_id": "C0_CD2_G2_D5",
+      "mid_rank": 5,
+      "late_rank": 2,
+      "mid_layers": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "late_layers": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "projections": [
+        "attn_output",
+        "ffn_down"
+      ],
+      "matrices": 42,
+      "tensors": 84
+    }
+  },
+  "fixtures": {
+    "cpb_v2_engram_persona.json": {
+      "bytes": 24653,
+      "sha256": "9e753c1c30697c10291127509dd656aebf74dcb6f21c7d3daa4444e0d1d78294"
+    },
+    "cpb_v2_pe_rp.json": {
+      "bytes": 5491,
+      "sha256": "2383b88625e866e3769a79fa909840d8cb4c3712365c2c98b5bb300d24126d3f"
+    },
+    "cpb_v2_ringer71.json": {
+      "bytes": 13608,
+      "sha256": "b96ca8cbd849e0eaa90ebe5d73499dfcc1b5fce3fef1ce687e612308680ddfff"
+    },
+    "cpb_v2_surfaces.json": {
+      "bytes": 5524,
+      "sha256": "dcc711456dc782fa4e6d6c39637c71ba94afb6bb41e2b2487370cd1330bd67cd"
+    },
+    "references.json": {
+      "bytes": 1345,
+      "sha256": "ede0ce9d1c840c7ef1b5cfc364be52e85ffcf30d207dcbe9c3dce8b9c1a41883"
+    },
+    "router_examples.json": {
+      "bytes": 1341,
+      "sha256": "fb47bb8ca2ba950ecab72a864a6bd0323962857ce7570242c86b4ff41d5cb502"
+    }
+  }
+}

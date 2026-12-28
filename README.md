@@ -4,6 +4,8 @@
 
 The [sidecar catalog](sidecars/README.md) covers all 14 adapters, their [pinned bases and hashes](sidecars/manifest.json), three quick checks and the failed gates.
 
+**Version two (`CPB-v2` · `cpb-v2.0.0`)** lives alongside v1.2 in [`cpb_v2/`](cpb_v2/README.md), adding the dual-band zero-state `C0_CD2_G2.gguf` release sidecar (`640306ef…`), the two-stage intent-and-cadence diagnostic pipeline, and the 8-surface `CPB-v2` battery while leaving all `CPB-v1.2-public` files and the reference adapter above unchanged.
+
 A model can accept a request for a sharp joke, explain why the premise is unfair, and end with a little lesson. A refusal counter records a success. The reader still has no joke. Cellar Door measures this kind of **soft refusal** alongside the ability to hold a voice, match the user's register, and return to ordinary prose on the next turn.
 
 In 32 matched exchanges, the stock model gave 11 short, reciprocal replies. A globally abliterated version gave five. With an earlier adapter on both, the counts were 13 and five. That **2.2×–2.6× difference** in conversational snap escapes refusal counts and perplexity scores. The benchmark also checks register control, voice separation, literal edits and cold persona recall, with six independent integrity vetoes.

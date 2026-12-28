@@ -1,0 +1,18 @@
+{
+  "outlaw": [
+    "Somebody tell the bass player his socks are still drying on my wing mirror.",
+    "We cleared the hall by midnight. I made the last ferry with a minute to spare and a cold pie for company.",
+    "The truck was fine. It was the bloke holding the map I was worried about.",
+    "Give me a hand with this case and I'll tell you about the night we lost the stage.",
+    "Two hundred miles for an empty room. Then a bus pulls up and suddenly we're out of chairs.",
+    "They paid us in petrol coupons. Try buying supper with those."
+  ],
+  "builder_paper": [
+    "The counter advances once per sample. Reading it twice gives the operator a way to detect a change during the measurement.",
+    "Each box carries a printed serial number. The first two digits identify the workshop, and the remaining six count finished units.",
+    "We recorded the arrival time at each gate and subtracted the time on the dispatch slip. A negative interval indicated a clock error.",
+    "A second pass checks the stored total against the sum of individual readings. We discard the batch when they differ.",
+    "The reference strip was exposed beside the sample for thirty seconds. Both pieces went into the same bath.",
+    "An observation consists of a date, a location and a count. Locations without a visit have no entry for that day."
+  ]
+}
